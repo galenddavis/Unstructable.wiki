@@ -32,6 +32,8 @@ Unstructable, an Instructables clone, is a DIY site that allows users to publicl
 
 ### 7. Production README (10/29/2021, 0.5 day)
 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
 ### Bonus 1: Dark Mode
 * Can switch site to dark mode without needing to be signed in. 
 * Dark mode will toggle between CSS sheets (light and dark color scheme.)
