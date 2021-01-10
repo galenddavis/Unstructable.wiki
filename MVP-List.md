@@ -9,7 +9,7 @@ Unstructable, an Instructables clone, is a DIY site that allows users to publicl
 
 ### 3. Creating and Editing Projects (3 days)
 * Users can create a new project. (Open project creation form, basic form for now.)
- * (Form has title, body, tag inputs)
+  * (Form has title, body, tag inputs)
 * Users can edit/delete their old projects. (When logged in, available from top nav bar. 
 * Users can tag their projects. 
 * All published projects can be viewed without logging in. 
