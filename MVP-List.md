@@ -69,7 +69,8 @@ Unstructable, an Instructables clone, is a DIY site that allows users to publicl
 ### Bonus 3: In progress projects (1 day)
 * Refactor create project page to allow users to save projects unfinished and come back later.  
 
-### Bonus 4: Like and Follow (2 days)
-* User can favorite projects
-* User can follow other Users (Followed users' projects will show up in following page)
+### Bonus 4: Project Categories (2 days)
+* User can add category on project create page. 
+* Add category links to nav-bar. 
+  * Category pages will feature only projects from that category. 
  
