@@ -6,15 +6,24 @@ Unstructable, an Instructables clone, is a DIY site that allows users to publicl
 * Users can create an account, log in, and logout. (All return to basic (for now) homepage on completion. 
 * There will be a demo account to try the site. (auto logs in with guest/password dummy account. 
 * Certain features are locked behind login. (favoriting projects, commenting) (Will prompt account creation)
+* All published projects can be viewed without logging in. 
+  * Basic (for now) Homepage has gallery of recent or top projects from various users. 
 
 ### 3. User Profile(2 days)
 * Refactor user sign up to take basic info in that will later show up on Profile.
-* Profile will show followed Users and their newest projects. (
+  * Input fields: Location, website, About, Occupation(drop down list)
+* Profile will show followed Users and their newest projects. 
+  * (Will load user's page or project view page)
 * Profile will show current User's favorited projects. 
 
 ### 3. Nav Bar (2 day)
 * Nav bar stays at the top of screen throughout the site. 
-* Links to homepage, profile, search field (not yet functional), User's personal projects page, and publish project button (Will load project creation page => (built out in next step))
+* Links: 
+  * Homepage, 
+  * Profile,
+  * Search field (not yet functional), 
+  * User's personal projects page,
+  * Publish project button (Will load project creation page => (built out in next step))
 
 ### 4. Creating and Editing Projects (3 days)
 * Users can create a new project. (Open project creation form)
@@ -22,8 +31,8 @@ Unstructable, an Instructables clone, is a DIY site that allows users to publicl
     * Clicking one will bring user to an edit page for the specific step. 
 * Users can edit/delete their old projects. (Clicking user icon brings dropdown w/ links to profile and projects pages. 
 * Users can tag their projects. 
-* All published projects can be viewed without logging in. 
-* Users can save a project unfinished and publish it later. 
+  * When they are in the edit page, there will be an input to add keywords/tags. 
+* Users can save a project unfinished and publish it later. (Bonus feature 3)
 
 ### 5. Project View Page(1 day)
 * Project Page will show how many favorites a page has. 
@@ -43,10 +52,6 @@ Unstructable, an Instructables clone, is a DIY site that allows users to publicl
 
 ### 8. Production README (0.5 day)
 
-
-***
-
-
 ### Bonus 1: Dark Mode(1 day)
 * Can switch site to dark mode without needing to be signed in. 
 * Dark mode will toggle between CSS sheets (light and dark color scheme.)
@@ -54,7 +59,10 @@ Unstructable, an Instructables clone, is a DIY site that allows users to publicl
 ### Bonus 2: Searching(1/17/2021, 1 day)
 * Users can search projects by username or project tags
 
-### Bonus 3: Like and Follow (2 days)
+### Bonus 3: In progress projects (1 day)
+* Refactor create project page to allow users to save projects unfinished and come back later.  
+
+### Bonus 4: Like and Follow (2 days)
 * User can favorite projects
 * User can follow other Users (Followed users' projects will show up in following page)
  
