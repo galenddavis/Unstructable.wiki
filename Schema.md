@@ -1,1 +1,4 @@
-## Postgres Database Schema
+# Postgres Database Schema
+
+***
+
