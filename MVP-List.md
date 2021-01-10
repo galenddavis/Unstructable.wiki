@@ -38,22 +38,26 @@ Unstructable, an Instructables clone, is a DIY site that allows users to publicl
 * _Users can save a project unfinished and publish it later. (Bonus feature 3)_
 
 ### 5. Project View Page(1 day)
-* Project Page will show how many favorites a page has. 
-* Project page will show how many times a project has been viewed. 
-* Project page will show how many comments there are on a project. 
+* Display following project properties (default 0):
+  * Page will show how many favorites a page has. 
+  * Page will show how many times a project has been viewed. 
+  * Page will show how many comments there are on a project. 
+* Page will have basic Discussion section at the bottom of page. 
+  * Placeholder buttons for adding comments/questions/tips if logged in.
+* Page will have banner:
+  * Creator's profile, 
+  * Placeholder follow button
 
 ### 6. User Interaction(2 days)
-* Users can comment on other user's projects. 
-* Users can reply to other comments. 
-* Users can edit and delete their own comments.
-* User comments will be A Tip/Question/Comment (questions and tips will have flair, comments will not)
+* Users can follow other users. 
+  * Follows will display on user's profile. 
+* From project view page:
+  * Users can comment on other user's projects. 
+     * User comments will be A Tip/Question/Comment (questions and tips will have flair, comments will not)
+  * Users can reply to other comments. 
+  * Users can edit and delete their own comments.
 
-### 7. User Profile(2 days)
-* Refactor user sign up to take basic info in that will later show up on Profile.
-* Profile will show followed Users and their newest projects. 
-* Profile will show current User's favorited projects. 
-
-### 8. Production README (0.5 day)
+### 7. Production README (0.5 day)
 
 ### Bonus 1: Dark Mode(1 day)
 * Can switch site to dark mode without needing to be signed in. 
