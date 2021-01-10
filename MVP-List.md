@@ -16,20 +16,23 @@ Unstructable, an Instructables clone, is a DIY site that allows users to publicl
   * (Will load user's page or project view page)
 * Profile will show current User's favorited projects. 
 
-### 3. Nav Bar (2 day)
+### 4. Nav Bar (2 day)
 * Nav bar stays at the top of screen throughout the site. 
 * Links: 
-  * Homepage, 
-  * Profile,
+  * Homepage, (Basic page created in step 2) 
+  * Profile, (Basic page created in step 2)
   * Search field (not yet functional), 
-  * User's personal projects page,
+  * User's personal projects page, (Basic <ul> of projects made by current user)
   * Publish project button (Will load project creation page => (built out in next step))
 
 ### 4. Creating and Editing Projects (3 days)
 * Users can create a new project. (Open project creation form)
   * Main create page will have list of steps with default step titles. 
     * Clicking one will bring user to an edit page for the specific step. 
-* Users can edit/delete their old projects. (Clicking user icon brings dropdown w/ links to profile and projects pages. 
+* Users can edit/delete their old projects. 
+  * Clicking user icon brings dropdown w/ links to profile and projects pages. 
+    * Create edit button on projects page. (brings user to create page preloaded with project info)
+      * Add drop down with option to delete project. 
 * Users can tag their projects. 
   * When they are in the edit page, there will be an input to add keywords/tags. 
 * Users can save a project unfinished and publish it later. (Bonus feature 3)
