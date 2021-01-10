@@ -34,8 +34,8 @@ Unstructable, an Instructables clone, is a DIY site that allows users to publicl
     * Create edit button on projects page. (brings user to create page preloaded with project info)
       * Add drop down with option to delete project. 
 * Users can tag their projects. 
-  * When they are in the edit page, there will be an input to add keywords/tags. 
-* Users can save a project unfinished and publish it later. (Bonus feature 3)
+  * When they are in the create/edit page, there will be an input to add keywords/tags. 
+* _Users can save a project unfinished and publish it later. (Bonus feature 3)_
 
 ### 5. Project View Page(1 day)
 * Project Page will show how many favorites a page has. 
