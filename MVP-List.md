@@ -66,7 +66,7 @@ Unstructable, an Instructables clone, is a DIY site that allows users to publicl
 ### Bonus 2: Searching(1/17/2021, 1 day)
 * Users can search projects by username or project tags
 
-### Bonus 3: In progress projects (1 day)
+### Bonus 3: In-progress projects (1 day)
 * Refactor create project page to allow users to save projects unfinished and come back later.  
 
 ### Bonus 4: Project Categories (2 days)
