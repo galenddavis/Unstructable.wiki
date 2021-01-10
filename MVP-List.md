@@ -1,6 +1,6 @@
 Unstructable, an Instructables clone, is a DIY site that allows users to publicly share guides and tutorials for projects, big and small, that they will get excited about, start, and then never finish. 
 
-### 1. Hosting on Heroku (1/10/2021)
+### 1. Hosting on Heroku (1/19/2021)
 
 ### 2. New Account creation, login, and demo login (2 days)
 * Users can create an account, log in, and logout. (All return to basic (for now) homepage on completion. 
@@ -57,7 +57,7 @@ Unstructable, an Instructables clone, is a DIY site that allows users to publicl
   * Users can reply to other comments. 
   * Users can edit and delete their own comments.
 
-### 7. Production README (0.5 day)
+### 7. Production README (1/29/2021, 0.5 day)
 
 ### Bonus 1: Dark Mode(1 day)
 * Can switch site to dark mode without needing to be signed in. 
