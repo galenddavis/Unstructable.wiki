@@ -3,35 +3,45 @@ Unstructable, an Instructables clone, is a DIY site that allows users to publicl
 ### 1. Hosting on Heroku (1/10/2021)
 
 ### 2. New Account creation, login, and demo login (2 days)
-* Users can create an account, log in, and logout. (All return to homepage on completion. 
+* Users can create an account, log in, and logout. (All return to basic (for now) homepage on completion. 
 * There will be a demo account to try the site. (auto logs in with guest/password dummy account. 
 * Certain features are locked behind login. (favoriting projects, commenting) (Will prompt account creation)
 
-### 3. Creating and Editing Projects (3 days)
-* Users can create a new project. (Open project creation form, basic form for now.)
-  * (Form has title, body, tag inputs)
-* Users can edit/delete their old projects. (When logged in, available from top nav bar. 
+### 3. User Profile(2 days)
+* Refactor user sign up to take basic info in that will later show up on Profile.
+* Profile will show followed Users and their newest projects. (
+* Profile will show current User's favorited projects. 
+
+### 3. Nav Bar (2 day)
+* Nav bar stays at the top of screen throughout the site. 
+* Links to homepage, profile, search field (not yet functional), User's personal projects page, and publish project button (Will load project creation page => (built out in next step))
+
+### 4. Creating and Editing Projects (3 days)
+* Users can create a new project. (Open project creation form)
+  * Main create page will have list of steps with default step titles. 
+    * Clicking one will bring user to an edit page for the specific step. 
+* Users can edit/delete their old projects. (Clicking user icon brings dropdown w/ links to profile and projects pages. 
 * Users can tag their projects. 
 * All published projects can be viewed without logging in. 
 * Users can save a project unfinished and publish it later. 
 
-### 4. Project View Page(1 day)
+### 5. Project View Page(1 day)
 * Project Page will show how many favorites a page has. 
 * Project page will show how many times a project has been viewed. 
 * Project page will show how many comments there are on a project. 
 
-### 5. User Interaction(2 days)
+### 6. User Interaction(2 days)
 * Users can comment on other user's projects. 
 * Users can reply to other comments. 
 * Users can edit and delete their own comments.
 * User comments will be A Tip/Question/Comment (questions and tips will have flair, comments will not)
 
-### 6. User Profile(2 days)
+### 7. User Profile(2 days)
 * Refactor user sign up to take basic info in that will later show up on Profile.
 * Profile will show followed Users and their newest projects. 
 * Profile will show current User's favorited projects. 
 
-### 7. Production README (0.5 day)
+### 8. Production README (0.5 day)
 
 
 ***
