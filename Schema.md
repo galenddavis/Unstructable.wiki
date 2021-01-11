@@ -26,7 +26,7 @@
 |---|---|---|
 | id | integer | not null, unique, primary key |
 | title | string | not null |
-| body | text | not null | *Ask josh about. If body is spread across steps that are created separately, should those be separate columns? 
+| body | text | not null | 
 | author_id | integer | not null, unique, indexed, foreign key|
 | category | string | not null |
 | created_at | datetime | not null |
@@ -34,6 +34,7 @@
 
 * Project belongs to user (author_id = users: id)
 * index on author id for searching. 
+*Ask josh about. If body is spread across steps that are created separately, should those be separate columns? 
 
 ## `favorites`
 
