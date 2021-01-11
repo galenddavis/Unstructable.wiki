@@ -37,8 +37,10 @@
 
 * Project belongs to user (author_id = users: id)
 * index on author id for searching. 
-* Ask josh about body. If body is spread across steps that are created separately, should that be a separate table? 
+* Ask josh: 
+  * If body is spread across steps that are created separately, should that be a separate table? 
   * Also not sure if the number of comments would be a property of the project, or if it should come from comments table. 
+  * Would category need it's own table? I figured it would just be a property and the category page would filter based on that property. 
 
 ## `comments`
 
@@ -53,6 +55,7 @@
 
 * A comment belongs to a project (project_id =  project: id)
 * a comment belongs to an an author (author_id = user: id)
+* A comment has a type (comment, tip, or question)
 
 
 ## `favorites`
@@ -67,6 +70,7 @@
 
 * User has_many favorite projects (through user_id)
 * Favorite has_one project (through project_id)
+
 
 
 
