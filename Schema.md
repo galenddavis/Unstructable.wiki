@@ -29,8 +29,8 @@
 | body | text | not null | 
 | creator_id | integer | not null, unique, indexed, foreign key|
 | category | string | not null |
-| favorites | integer | |
-| views | integer | |
+| favorites | integer | not null |
+| views | integer | not null |
 | comments | integer | |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
