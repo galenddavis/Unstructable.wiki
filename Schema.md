@@ -18,7 +18,7 @@
 
 * index on username for searching (unique)
 * index on session_token (unique)
-* User has many projects (id = projects: author_id)
+* User has many projects (id = projects: creator_id)
 
 ## `projects`
 
@@ -27,7 +27,7 @@
 | id | integer | not null, unique, primary key |
 | title | string | not null |
 | body | text | not null | 
-| author_id | integer | not null, unique, indexed, foreign key|
+| creator_id | integer | not null, unique, indexed, foreign key|
 | category | string | not null |
 | favorites | integer | |
 | views | integer | |
@@ -46,9 +46,13 @@
 |---|---|---|
 | id |integer | not null, primary key|
 | project_id | integer |not null, foreign key|
-| user_id | integer | not_null, foreign key| 
+| author_id | integer | not_null, foreign key| 
+| type | | string | not null | 
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
+
+* A comment belongs to a project (project_id =  project: id)
+* a comment belongs to an an author (author_id = user: id)
 
 
 ## `favorites`
