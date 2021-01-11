@@ -29,12 +29,27 @@
 | body | text | not null | 
 | author_id | integer | not null, unique, indexed, foreign key|
 | category | string | not null |
+| favorites | integer | |
+| views | integer | |
+| comments | integer | |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
 * Project belongs to user (author_id = users: id)
 * index on author id for searching. 
-*Ask josh about. If body is spread across steps that are created separately, should those be separate columns? 
+* Ask josh about body. If body is spread across steps that are created separately, should that be a separate table? 
+  * Also not sure if the number of comments would be a property of the project, or if it should come from comments table. 
+
+## `comments`
+
+| column name | data type | details |
+|---|---|---|
+| id |integer | not null, primary key|
+| project_id | integer |not null, foreign key|
+| user_id | integer | not_null, foreign key| 
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
 
 ## `favorites`
 
