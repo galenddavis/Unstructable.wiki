@@ -18,7 +18,20 @@
 
 * index on username for searching (unique)
 * index on session_token (unique)
-* User has many projects (id = projects: creator_id)
+* User `has_many` projects (id = projects: creator_id)
+
+## `followers`
+| column name | data type | details |
+|---|---|---|
+| user_id | integer | not null, unique, foreign key |
+| following_id | integer | not null, unique, foreign key |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
+* Followers `belongs_to` user (user_id = users: id)
+* User `has_many` followed users (following_id = followed user: id)
+* Ask Josh:
+  * Do I actually need this table, or is this just a generated joins table
 
 ## `projects`
 
@@ -35,7 +48,7 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-* Project belongs to user (author_id = users: id)
+* Project `belongs_to` user (author_id = users: id)
 * index on author id for searching. 
 * Ask josh: 
   * If body is spread across steps that are created separately, should that be a separate table? 
@@ -53,9 +66,9 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-* A comment belongs to a project (project_id =  project: id)
-* a comment belongs to an an author (author_id = user: id)
-* A comment has a type (comment, tip, or question)
+* A comment `belongs_to` a project (project_id =  project: id)
+* a comment `belongs_to` an an author (author_id = user: id)
+* A comment `has_one` type (comment, tip, or question)
 
 
 ## `favorites`
@@ -68,8 +81,8 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-* User has_many favorite projects (through user_id)
-* Favorite has_one project (through project_id)
+* User `has_many` favorite projects (through user_id)
+* Favorite `has_one` project (through project_id)
 
 
 
