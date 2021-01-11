@@ -42,13 +42,12 @@
 | id |integer | not null, primary key|
 | project_id | integer |not null, unique, foreign key|
 | user_id | integer | not_null, unique, foreign key| 
-
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
 * User has_many favorite projects (through user_id)
-* favorite has_one project (through project_id)
-\
+* Favorite has_one project (through project_id)
+
 
 
 
