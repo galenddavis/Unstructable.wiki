@@ -12,7 +12,7 @@ Unstructable, an Instructables clone, is a DIY site that allows users to publicl
 
 ### 3. User Profile(2 days)
 * Refactor user sign up to take basic info in that will later show up on Profile.
-  * Input fields: Location, website, About, Occupation(drop down list)
+  * Input fields: website, About, Occupation(drop down list)
 * Profile will show followed Users and their newest projects. 
   * (Will load user's page or project view page)
 * Profile will show current User's favorited projects. 
