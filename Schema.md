@@ -41,7 +41,6 @@
 | title | string | not null |
 | body | text | not null | 
 | creator_id | integer | not null, unique, indexed, foreign key|
-| steps | array |
 | category | string | not null |
 | favorites | integer | not null |
 | views | integer | not null |
