@@ -48,8 +48,8 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-* Project `belongs_to` user (author_id = users: id)
-* index on author id for searching. 
+* Project `belongs_to` user (creator_id = users: id)
+* index on creator_id for searching. 
 * Ask josh: 
   * If body is spread across steps that are created separately, should that be a separate table? 
   * Also not sure if the number of comments would be a property of the project, or if it should come from comments table. 
