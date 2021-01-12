@@ -2,4 +2,4 @@
 
 ***
 
-* `GET ` `StaticPagesController#root`
+* `GET /` `StaticPagesController#root`
