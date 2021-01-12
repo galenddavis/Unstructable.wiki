@@ -62,6 +62,7 @@
 | id |integer | not null, primary key|
 | project_id | integer |not null, foreign key|
 | author_id | integer | not_null, foreign key| 
+| body | string | not null |
 | type | | string | not null | 
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
