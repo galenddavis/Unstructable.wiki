@@ -55,6 +55,19 @@
   * Also not sure if the number of comments would be a property of the project, or if it should come from comments table. 
   * Would category need it's own table? I figured it would just be a property and the category page would filter based on that property. 
 
+## `steps`
+
+| column name | data type | details |
+|---|---|---|
+| id | integer | not null, unique, primary key |
+| title | string | not null |
+| body | text | not null | 
+| project_id | integer | not null, foreign key|
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
+* Step `belongs_to` project (project_id = project: id)
+
 ## `comments`
 
 | column name | data type | details |
