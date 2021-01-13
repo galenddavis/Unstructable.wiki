@@ -12,7 +12,7 @@
 
 ### `session`
 *`POST /api/session` - Creates a new session for login. 
-*`DELETE /api/session` - Deletes session data at logout. 
+* `DELETE /api/session` - Deletes session data at logout. 
 
 ### `projects`
 * `GET /api/projects` - Get all projects' data, can be sorted according to favorites/views. 
