@@ -6,6 +6,7 @@
                 id: 1,
                 username: "Trash", 
                 occupation: "student",
+                email: test@email.com
                 user_bio: "Entry level programmer with a passion for making",
                 website: "www.trash.edu"
 
