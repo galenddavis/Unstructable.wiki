@@ -20,6 +20,7 @@
 * `POST /api/projects` - Submits new lesson form and adds it to the lessons db table. 
 * `PATCH /api/projects/:id` - Allows for editing an existing lesson. 
 * `DELETE /api/projects/:id` - Removes a project from the db. 
+* `GET /api/projects/comments/:project_id` - Get all the comments for a specific post. 
 
 ### `steps`
 * `GET /api/projects/:project_id/steps` - Get all the steps for a specified project. 
@@ -28,4 +29,9 @@
 * `DELETE /api/steps/:id` - Removes a project from a project in the db. 
 
 * Ask Josh, should those first two technically be a part of the projects routes since they will always be called in direct relation to a specific project?
+
+### `comments`
+* `POST /api/comments/:project_id` - Posts a comment on a project
+* `PATCH /api/comments/:id` - Updates a comment.
+* `DELETE /api/comments/:id` - Deletes a comment. 
 
