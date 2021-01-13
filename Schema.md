@@ -10,7 +10,7 @@
 | username | string | not null, indexed, unique |
 | occupation | string | not null |
 | email | string | not null, unique |
-||location | string | |
+| location | string | |
 | user_bio | text | |
 | website | string | |
 | password_digest| string | not null |
