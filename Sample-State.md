@@ -16,6 +16,7 @@
                 id: 2,
                 username: "CallmeGalen", 
                 occupation: "Hobbyist",
+                email: "glen@email.com,
                 user_bio: "",
                 website: ""
 
