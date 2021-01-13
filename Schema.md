@@ -9,6 +9,8 @@
 | id | integer | not null, unique, primary key |
 | username | string | not null, indexed, unique |
 | occupation | string | not null |
+| email | string | not null, unique |
+||location | string | |
 | user_bio | text | |
 | website | string | |
 | password_digest| string | not null |
