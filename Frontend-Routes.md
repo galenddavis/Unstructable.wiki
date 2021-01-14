@@ -22,11 +22,11 @@ Everything below falls into App and will be rendered between the header and foot
   * `redirect_to /`
 * `/users/id`
   * `userShow` - profile page
-  * `/followers/user_id` - List of followers available from profile. 
   * `/followers/following_id` - List of followed users available from profile. 
   * `/edit` - User edit profile page
   * `/favoritesIndex` - Favorited project section of page. 
     * `favoritesIndexItem` - Mapped list of favorited projects. 
+  * `userProjects` - List of projects published by user. 
 
 * `projects/new`
   * `projectForm`
