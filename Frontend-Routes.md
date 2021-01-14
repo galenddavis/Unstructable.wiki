@@ -19,9 +19,15 @@ Everything below falls into App and will be rendered between the header and foot
 * `/signup`
   * `SessionForm`
 * `/logout`
+* `/users/id`
+  * `userShow` - profile page
+  * `/followers/user_id` - List of followers available from profile. 
+  * `/followers/following_id` - List of followed users available from profile. 
+  * `/edit` - User edit profile page
+
 * `projects/new`
   * `projectForm`
-* `project/edit/project:id`
+* `project/edit/project/id`
   * `projectEditForm`
   * `/steps/id` - Step edit received from inside project edit form. 
     * `stepEditForm`
