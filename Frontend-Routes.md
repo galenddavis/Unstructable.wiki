@@ -19,6 +19,7 @@ Everything below falls into App and will be rendered between the header and foot
 * `/signup`
   * `SessionForm`
 * `/logout`
+  * `redirect_to /`
 * `/users/id`
   * `userShow` - profile page
   * `/followers/user_id` - List of followers available from profile. 
