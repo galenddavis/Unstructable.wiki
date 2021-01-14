@@ -4,4 +4,10 @@ Overall structure of the site:
    * `App`
       * `Header`
          * `Search and Profile dropdown`
-      * `Footer
+      * `Footer`
+
+* Note for Josh. I liked how you structured this overview in the docs you showed us so I tried to recreate it. I hope that doesn't count as plagiarism but I can change it if it does. 
+
+***
+Everything else is rendered between the header and footer. 
+
