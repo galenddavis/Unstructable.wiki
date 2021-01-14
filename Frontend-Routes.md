@@ -32,3 +32,8 @@ Everything below falls into App and will be rendered between the header and foot
   * `/steps/id` - Step edit received from inside project edit form. 
     * `stepEditForm`
 
+* `projects/id`
+  * `projectShow`
+    * `StepsIndex` - Steps overall object on project show page
+      * `stepsIndexItems` - mapped list of steps corresponding to this project. 
+
