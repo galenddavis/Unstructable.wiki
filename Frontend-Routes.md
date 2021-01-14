@@ -24,6 +24,8 @@ Everything below falls into App and will be rendered between the header and foot
   * `/followers/user_id` - List of followers available from profile. 
   * `/followers/following_id` - List of followed users available from profile. 
   * `/edit` - User edit profile page
+  * `/favoritesIndex` - Favorited project section of page. 
+    * `favoritesIndexItem` - Mapped list of favorited projects. 
 
 * `projects/new`
   * `projectForm`
@@ -36,4 +38,8 @@ Everything below falls into App and will be rendered between the header and foot
   * `projectShow`
     * `StepsIndex` - Steps overall object on project show page
       * `stepsIndexItems` - mapped list of steps corresponding to this project. 
+    * `commentsIndex`
+      * `commentsIndexItems` - mapped list of comments.
+      * `comments/new` - 
+        * `newCommentForm`
 
