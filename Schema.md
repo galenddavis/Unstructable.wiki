@@ -78,13 +78,13 @@
 | project_id | integer |not null, foreign key|
 | author_id | integer | not_null, foreign key| 
 | body | string | not null |
-| type | | string | not null | 
+| comment_style | | string | not null | 
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
 * A comment `belongs_to` a project (project_id =  project: id)
 * a comment `belongs_to` an an author (author_id = user: id)
-* A comment `has_one` type (comment, tip, or question)
+* A comment `has_one` `comment_style` (comment, tip, or question)
 
 
 ## `favorites`
