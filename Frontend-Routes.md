@@ -11,8 +11,9 @@ Overall structure of the site:
 ***
 Everything below falls into App and will be rendered between the header and footer.
 
-* `/`
-  * ``
+* `/index` - No splash page. Index is the same logged in or logged out. 
+  * `FeaturedProjects`
+    * `FeaturedProjectsItems`
 * `/login`
   * `SessionForm`
 * `/signup`
