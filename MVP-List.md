@@ -26,7 +26,7 @@ Unstructable, an Instructables clone, is a DIY site that allows users to publicl
   * User's personal projects page, (Basic <ul> of projects made by current user)
   * Publish project button (Will load project creation page => (built out in next step))
 
-### 4. Creating and Editing Projects (3 days)
+### 5. Creating and Editing Projects (3 days)
 * Users can create a new project. (Open project creation form)
   * Main create page will have list of steps with default step titles. 
     * Clicking one will bring user to an edit page for the specific step. 
@@ -38,7 +38,7 @@ Unstructable, an Instructables clone, is a DIY site that allows users to publicl
   * When they are in the create/edit page, there will be an input to add keywords/tags. 
 * _Users can save a project unfinished and publish it later. (Bonus feature 3)_
 
-### 5. Project View Page(1 day)
+### 6. Project View Page(1 day)
 * Display following project properties (default 0):
   * Page will show how many favorites a page has. 
   * Page will show how many times a project has been viewed. 
@@ -49,7 +49,7 @@ Unstructable, an Instructables clone, is a DIY site that allows users to publicl
   * Creator's profile, 
   * Placeholder follow button
 
-### 6. User Interaction(2 days)
+### 7. User Interaction(2 days)
 * Users can follow other users. 
   * Follows will display on user's profile. 
 * From project view page:
@@ -58,7 +58,7 @@ Unstructable, an Instructables clone, is a DIY site that allows users to publicl
   * Users can reply to other comments. 
   * Users can edit and delete their own comments.
 
-### 7. Production README (1/29/2021, 0.5 day)
+### 8. Production README (1/29/2021, 0.5 day)
 
 ### Bonus 1: Dark Mode(1 day)
 * Can switch site to dark mode without needing to be signed in. 
