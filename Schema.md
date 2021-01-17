@@ -47,11 +47,11 @@
 | keys | string | not null |
 | favorites | integer | not null |
 | views | integer | not null |
-| comments | integer | |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
 * Project `belongs_to` user (creator_id = users: id)
+* Project `has_many` comments (id = comments: project_id)
 * index on creator_id for searching. 
 * Ask josh: 
   * If body is spread across steps that are created separately, should that be a separate table? 
@@ -65,6 +65,7 @@
 | id | integer | not null, unique, primary key |
 | title | string | not null |
 | body | text | not null | 
+| media | string/link | |
 | project_id | integer | not null, foreign key|
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
@@ -100,6 +101,7 @@
 
 * User `has_many` favorite projects (through user_id)
 * Favorite `has_one` project (through project_id)
+* Favorite `belongs_to` project (project_id = projects: id)
 
 
 
