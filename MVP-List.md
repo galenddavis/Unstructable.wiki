@@ -32,7 +32,7 @@ Unstructable, an Instructables clone, is a DIY site that allows users to publicl
   * Users can reply to other comments. 
   * Users can edit and delete their own comments.
 
-### 5. Adding media to projects (
+### 5. Adding media to projects
 * Refactor project creation and editing to allow for embedding of videos and images. 
 * Integrate Active storage and AWS S3 for holding multimedia. 
 
@@ -47,12 +47,6 @@ Unstructable, an Instructables clone, is a DIY site that allows users to publicl
   * User's personal projects page, (Basic <ul> of projects made by current user)
   * Publish project button (Will load project creation page => (built out in next step))
   
-
-### 3. User Profile(2 days)
-
-* Profile will show followed Users and their newest projects. 
-  * (Will load user's page or project view page)
-* Profile will show current User's favorited projects. 
 
 ### 6. Project View Page(1 day)
 * Display following project properties (default 0):
@@ -71,7 +65,10 @@ Unstructable, an Instructables clone, is a DIY site that allows users to publicl
 * Can switch site to dark mode without needing to be signed in. 
 * Dark mode will toggle between CSS sheets (light and dark color scheme.)
 
-
+### Bonus 2: User Profile(2 days)
+* Profile will show followed Users and their newest projects. 
+  * (Will load user's page or project view page)
+* Profile will show current User's favorite projects. 
 
 ### Bonus 3: In-progress projects (1 day)
 * Refactor create project page to allow users to save projects unfinished and come back later.  
