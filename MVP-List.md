@@ -5,14 +5,15 @@ Unstructable, an Instructables clone, is a DIY site that allows users to publicl
 
 ### 2. New Account creation, login, and demo login (2 days)
 * Users can create an account, log in, and logout. (All return to basic (for now) homepage on completion. 
+  * User sign up to take basic info in that will later show up on Profile in addition to username/password.
+    * Input fields: website, About, Occupation(drop down list)
 * There will be a demo account to try the site. (auto logs in with guest/password dummy account. 
 * Certain features are locked behind login. (favoriting projects, commenting) (Will prompt account creation)
 * All published projects can be viewed without logging in. 
   * Basic (for now) Homepage has gallery of recent or top projects from various users. 
 
 ### 3. User Profile(2 days)
-* Refactor user sign up to take basic info in that will later show up on Profile.
-  * Input fields: website, About, Occupation(drop down list)
+
 * Profile will show followed Users and their newest projects. 
   * (Will load user's page or project view page)
 * Profile will show current User's favorited projects. 
@@ -49,16 +50,7 @@ Unstructable, an Instructables clone, is a DIY site that allows users to publicl
   * Creator's profile, 
   * Placeholder follow button
 
-### 7. User Interaction(2 days)
-* Users can follow other users. 
-  * Follows will display on user's profile. 
-* From project view page:
-  * Users can comment on other user's projects. 
-     * User comments will be A Tip/Question/Comment (questions and tips will have flair, comments will not)
-  * Users can reply to other comments. 
-  * Users can edit and delete their own comments.
-
-### 8. Production README (1/29/2021, 0.5 day)
+### 7. Production README (1/29/2021, 0.5 day)
 
 ### Bonus 1: Dark Mode(1 day)
 * Can switch site to dark mode without needing to be signed in. 
@@ -74,4 +66,14 @@ Unstructable, an Instructables clone, is a DIY site that allows users to publicl
 * User can add category on project create page. 
 * Add category links to nav-bar. 
   * Category pages will feature only projects from that category. 
+
+
+### Bonus 5: User Interaction(2 days)
+* Users can follow other users. 
+  * Follows will display on user's profile. 
+* From project view page:
+  * Users can comment on other user's projects. 
+     * User comments will be A Tip/Question/Comment (questions and tips will have flair, comments will not)
+  * Users can reply to other comments. 
+  * Users can edit and delete their own comments.
  
