@@ -26,7 +26,7 @@ Unstructable, an Instructables clone, is a DIY site that allows users to publicl
   * When they are in the create/edit page, there will be an input to add keywords/tags. 
 * Users can save a project unfinished and publish it later. (Bonus feature 3)
 
-### 4. Comment on Projects/ Project view page
+### 4. Comment on Projects/ Project view page (2 days)
 * Page will have banner:
   * Creator's profile, 
   * Placeholder follow button
@@ -40,7 +40,7 @@ Unstructable, an Instructables clone, is a DIY site that allows users to publicl
   * Users can reply to other comments. 
   * Users can edit and delete their own comments.
 
-### 5. Adding media to projects
+### 5. Adding media to projects (2 days)
 * Refactor project creation and editing to allow for embedding of videos and images. 
 * Integrate Active storage and AWS S3 for holding multimedia. 
 
@@ -52,7 +52,8 @@ Unstructable, an Instructables clone, is a DIY site that allows users to publicl
   * Homepage, (Basic page created in step 2) 
   * Profile, (Basic page created in step 2)
   * Search field 
-  * User's personal projects page, (Basic <ul> of projects made by current user)
+  * Each category index page. 
+  * User's show page, (Basic <ul> of projects made by current user)
   * Publish project button (Will load project creation page => (built out in next step))
   
 ### 7. Production README (1/29/2021, 0.5 day)
