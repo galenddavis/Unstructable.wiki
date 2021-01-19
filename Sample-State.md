@@ -1,4 +1,5 @@
 ```js
+
 {
     entities: {
         users: {
@@ -93,16 +94,21 @@
             }
         }
 
-        ui: {
-            loading: true/false, 
-        }
-
-        errors: {
-            login: ["Username or password incorrect", "Username cannot be blank"],
-            createProject: ["Project body cannot be blank", "Project title cannot be blank", "Project needs a category"],
-            createComment: ["Must be logged in to comment"]
-        }
     }
-    session: { currentUserId: 1}
+
+    session: { 
+        currentUserId: 1
+    }
+
+    ui: {
+        loading: true/false, 
+    }
+
+    errors: {
+        login: ["Username or password incorrect", "Username cannot be blank"],
+        createProject: ["Project body cannot be blank", "Project title cannot be blank", "Project needs a category"],
+        createComment: ["Must be logged in to comment"]
+    }
+    
 }
 ```
