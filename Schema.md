@@ -50,6 +50,7 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
+* Favorites is an array of users who have favorited this project. 
 * Project `belongs_to` user (creator_id = users: id)
 * Project `has_many` comments (id = comments: project_id)
 * index on creator_id for searching. 
