@@ -44,7 +44,6 @@
 | body | text | not null | 
 | creator_id | integer | not null, unique, indexed, foreign key|
 | category | string | not null |
-| keys | string | not null |
 | favorites | integer | not null |
 | views | integer | not null |
 | created_at | datetime | not null |
@@ -53,11 +52,22 @@
 * Favorites is an array of users who have favorited this project. 
 * Project `belongs_to` user (creator_id = users: id)
 * Project `has_many` comments (id = comments: project_id)
+* A Project `has many` tags (id = tag: project_id)
 * index on creator_id for searching. 
 * Ask josh: 
   * If body is spread across steps that are created separately, should that be a separate table? 
   * Also not sure if the number of comments would be a property of the project, or if it should come from comments table. 
   * Would category need it's own table? I figured it would just be a property and the category page would filter based on that property. 
+
+## `tags`
+
+| column name | data type | details |
+|---|---|---|
+| id | integer | not null |
+| body | string | not null |
+| project_id | integer| not null, foreign key |
+
+* A Tag `belongs to` a project ( project_id = project :id )
 
 ## `steps`
 
