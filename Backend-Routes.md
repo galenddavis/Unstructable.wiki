@@ -8,7 +8,7 @@
 * `GET /api/users/:id` - Returns specific users' info from users table.
 * `POST /api/users`- Sign up feature. 
 * `PATCH /api/users/:id`- Edit a user. 
-* `GET /api/users/followers/following_id`- Get a list of users the current user follows. 
+* `GET /api/users/followers/:following_id`- Get a list of users the current user follows. 
 
 ### `session`
 *`POST /api/session` - Creates a new session for login. 
@@ -16,7 +16,7 @@
 
 ### `projects`
 * `GET /api/projects` - Get all projects' data, can be sorted according to favorites/views. 
-* `GET /api/projects/category` - Get all projects in a certain category. 
+* `GET /api/projects/:category` - Get all projects in a certain category. 
 * `POST /api/projects` - Submits new lesson form and adds it to the lessons db table. 
 * `PATCH /api/projects/:id` - Allows for editing an existing lesson. 
 * `DELETE /api/projects/:id` - Removes a project from the db. 
