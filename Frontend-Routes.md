@@ -27,9 +27,14 @@ Everything below falls into App and will be rendered between the header and foot
   * `userProjects` - List of projects published by user. 
 
 * `projects/new`
+  * `project/create` - Splash page for creation. Overview of project creation. Link to form. 
   * `projectForm`
+  * Modal - Prompts name of project. Form underneath is same as project edit. Modal only shows up for new projects. 
+    *Once this closes, new/edit forms are the same. 
+  
 * `project/edit/project/id`
   * `projectEditForm`
+    * Media upload modal. 
   * `/steps/id` - Step edit received from inside project edit form. 
     * `stepEditForm`
 
